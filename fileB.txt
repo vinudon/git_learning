@@ -2,5 +2,4 @@ this is file B
 
 this is a change for feature branch v2
 
-This is a chanhe v1
-
+This is a change v2
